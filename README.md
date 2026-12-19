@@ -12,11 +12,15 @@ I'm Mohammadreza, a Computer Engineering student interested in software developm
 
 ### Technical Skills
 
-- **Programming:** Python
-- **GUI Development:** CustomTkinter
-- **Database:** SQLite
-- **Data Analysis:** NumPy, Pandas, Matplotlib
-- **Tools:** Git, GitHub, VS Code
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sqlite,git,github,vscode" />
+</p>
+
+### Libraries & Frameworks
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" />
+</p>
 
 ### Featured Projects
 
