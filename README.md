@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**rezagols/rezagols** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mohammadreza, a Computer Engineering student interested in software development, Python programming, and Artificial Intelligence.
 
-Here are some ideas to get you started:
+### About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Engineering student at University of Yasuj
+- 🐍 Currently improving my Python programming skills
+- 🤖 Learning Machine Learning and Artificial Intelligence
+- 💻 Interested in building practical software projects
+- 🎯 Working towards becoming an AI/ML Engineer
+
+### Technical Skills
+
+- **Programming:** Python
+- **GUI Development:** CustomTkinter
+- **Database:** SQLite
+- **Data Analysis:** NumPy, Pandas, Matplotlib
+- **Tools:** Git, GitHub, VS Code
+
+### Featured Projects
+
+**Expense Tracker**
+
+A desktop application built with Python, CustomTkinter, and SQLite.
+
+- Expense management and tracking
+- Data visualization and reports
+- CSV export
+- Standalone Windows executable
+
+[View Project](https://github.com/rezagols/Expense_tracker)
+
+**To-Do List**
+
+A desktop task management application built with Python, CustomTkinter, and SQLite.
+
+[View Repository](https://github.com/rezagols/To-Do-List-Project)
+
+### Currently Learning
+
+- Advanced Python
+- Machine Learning
+- Data Analysis
