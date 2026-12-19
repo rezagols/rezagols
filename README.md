@@ -24,6 +24,7 @@ I'm Mohammadreza, a Computer Engineering student interested in software developm
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/CustomTkinter-2B2B2B?style=for-the-badge&logo=python&logoColor=white" />
 </p>
+
 ### Featured Projects
 
 **Expense Tracker**
